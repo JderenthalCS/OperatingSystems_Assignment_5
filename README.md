@@ -1,0 +1,1 @@
+This program computes the waiting time and turnaround time for a set of processes using FCFS and non-preemptive SJF scheduling algorithms. It outputs individual process results and calculates the average waiting and turnaround times for each scheduling method.
